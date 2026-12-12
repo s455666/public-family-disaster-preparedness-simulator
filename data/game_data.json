@@ -1,0 +1,1079 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "item-01",
+      "name": {
+        "zh": "礦泉水",
+        "en": "Bottled water"
+      },
+      "category": {
+        "zh": "飲食",
+        "en": "Food & water"
+      },
+      "audience": "general",
+      "context": "water",
+      "weight": 3
+    },
+    {
+      "id": "item-02",
+      "name": {
+        "zh": "高熱量營養口糧",
+        "en": "High-energy ration bars"
+      },
+      "category": {
+        "zh": "飲食",
+        "en": "Food & water"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-03",
+      "name": {
+        "zh": "易開罐頭",
+        "en": "Easy-open canned food"
+      },
+      "category": {
+        "zh": "飲食",
+        "en": "Food & water"
+      },
+      "audience": "general",
+      "context": "water",
+      "weight": 2
+    },
+    {
+      "id": "item-04",
+      "name": {
+        "zh": "軟質保久乳",
+        "en": "Shelf-stable soft milk"
+      },
+      "category": {
+        "zh": "飲食",
+        "en": "Food & water"
+      },
+      "audience": "senior",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-05",
+      "name": {
+        "zh": "巧克力",
+        "en": "Chocolate"
+      },
+      "category": {
+        "zh": "飲食",
+        "en": "Food & water"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 1
+    },
+    {
+      "id": "item-06",
+      "name": {
+        "zh": "鹽糖",
+        "en": "Salt and sugar tablets"
+      },
+      "category": {
+        "zh": "飲食",
+        "en": "Food & water"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 1
+    },
+    {
+      "id": "item-07",
+      "name": {
+        "zh": "綜合維他命",
+        "en": "Multivitamins"
+      },
+      "category": {
+        "zh": "飲食",
+        "en": "Food & water"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 1
+    },
+    {
+      "id": "item-08",
+      "name": {
+        "zh": "常備退燒止痛藥",
+        "en": "Fever and pain relief medicine"
+      },
+      "category": {
+        "zh": "醫療",
+        "en": "Medical"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 3
+    },
+    {
+      "id": "item-09",
+      "name": {
+        "zh": "慢性病處方藥",
+        "en": "Prescription medicine for chronic conditions"
+      },
+      "category": {
+        "zh": "醫療",
+        "en": "Medical"
+      },
+      "audience": "senior",
+      "context": "evacuation",
+      "weight": 3
+    },
+    {
+      "id": "item-10",
+      "name": {
+        "zh": "腸胃藥",
+        "en": "Digestive medicine"
+      },
+      "category": {
+        "zh": "醫療",
+        "en": "Medical"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-11",
+      "name": {
+        "zh": "急救箱",
+        "en": "First-aid kit"
+      },
+      "category": {
+        "zh": "醫療",
+        "en": "Medical"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 3
+    },
+    {
+      "id": "item-12",
+      "name": {
+        "zh": "消毒酒精",
+        "en": "Rubbing alcohol"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "general",
+      "context": "water",
+      "weight": 2
+    },
+    {
+      "id": "item-13",
+      "name": {
+        "zh": "醫療口罩",
+        "en": "Medical masks"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-14",
+      "name": {
+        "zh": "抽取式衛生紙",
+        "en": "Tissues"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-15",
+      "name": {
+        "zh": "抗菌濕紙巾",
+        "en": "Antibacterial wipes"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "general",
+      "context": "water",
+      "weight": 2
+    },
+    {
+      "id": "item-16",
+      "name": {
+        "zh": "成人紙尿褲",
+        "en": "Adult diapers"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "senior",
+      "context": "water",
+      "weight": 2
+    },
+    {
+      "id": "item-17",
+      "name": {
+        "zh": "衛生棉",
+        "en": "Sanitary pads"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-18",
+      "name": {
+        "zh": "假牙與清潔錠",
+        "en": "Dentures and cleaning tablets"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "senior",
+      "context": "water",
+      "weight": 2
+    },
+    {
+      "id": "item-19",
+      "name": {
+        "zh": "乾洗髮噴霧",
+        "en": "Dry shampoo"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "general",
+      "context": "water",
+      "weight": 1
+    },
+    {
+      "id": "item-20",
+      "name": {
+        "zh": "黑色大塑膠袋",
+        "en": "Heavy-duty trash bags"
+      },
+      "category": {
+        "zh": "衛生",
+        "en": "Hygiene"
+      },
+      "audience": "general",
+      "context": "water",
+      "weight": 2
+    },
+    {
+      "id": "item-21",
+      "name": {
+        "zh": "手搖發電手電筒",
+        "en": "Hand-crank flashlight"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "power",
+      "weight": 3
+    },
+    {
+      "id": "item-22",
+      "name": {
+        "zh": "備用乾電池",
+        "en": "Spare batteries"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "power",
+      "weight": 2
+    },
+    {
+      "id": "item-23",
+      "name": {
+        "zh": "大容量行動電源",
+        "en": "High-capacity power bank"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "power",
+      "weight": 2
+    },
+    {
+      "id": "item-24",
+      "name": {
+        "zh": "隨身收音機",
+        "en": "Portable radio"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "power",
+      "weight": 2
+    },
+    {
+      "id": "item-25",
+      "name": {
+        "zh": "高分貝哨子",
+        "en": "High-decibel whistle"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "student",
+      "context": "trapped",
+      "weight": 3
+    },
+    {
+      "id": "item-26",
+      "name": {
+        "zh": "防風打火機",
+        "en": "Windproof lighter"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "power",
+      "weight": 1
+    },
+    {
+      "id": "item-27",
+      "name": {
+        "zh": "多功能瑞士刀",
+        "en": "Multitool"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 2
+    },
+    {
+      "id": "item-28",
+      "name": {
+        "zh": "防滑粗棉手套",
+        "en": "Grip work gloves"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 2
+    },
+    {
+      "id": "item-29",
+      "name": {
+        "zh": "輕便雨衣",
+        "en": "Lightweight raincoat"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "student",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-30",
+      "name": {
+        "zh": "鋁箔保暖毯",
+        "en": "Foil emergency blanket"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "general",
+      "context": "power",
+      "weight": 3
+    },
+    {
+      "id": "item-31",
+      "name": {
+        "zh": "暖暖包",
+        "en": "Disposable heat packs"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "senior",
+      "context": "power",
+      "weight": 1
+    },
+    {
+      "id": "item-32",
+      "name": {
+        "zh": "禦寒防風外套",
+        "en": "Warm windproof jacket"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-33",
+      "name": {
+        "zh": "厚底防護鞋",
+        "en": "Sturdy protective shoes"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 3
+    },
+    {
+      "id": "item-34",
+      "name": {
+        "zh": "老花眼鏡",
+        "en": "Reading glasses"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "senior",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-35",
+      "name": {
+        "zh": "備用近視眼鏡",
+        "en": "Spare prescription glasses"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "student",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-36",
+      "name": {
+        "zh": "防災防砸頭套",
+        "en": "Protective safety hood"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "student",
+      "context": "trapped",
+      "weight": 3
+    },
+    {
+      "id": "item-37",
+      "name": {
+        "zh": "堅固安全帽",
+        "en": "Sturdy helmet"
+      },
+      "category": {
+        "zh": "防護",
+        "en": "Protection"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 3
+    },
+    {
+      "id": "item-38",
+      "name": {
+        "zh": "尼龍求生繩索",
+        "en": "Nylon utility rope"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 1
+    },
+    {
+      "id": "item-39",
+      "name": {
+        "zh": "夜間螢光棒",
+        "en": "Glow sticks"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "power",
+      "weight": 1
+    },
+    {
+      "id": "item-40",
+      "name": {
+        "zh": "輕便桌遊或撲克牌",
+        "en": "Compact board game or playing cards"
+      },
+      "category": {
+        "zh": "安撫",
+        "en": "Comfort"
+      },
+      "audience": "student",
+      "context": "evacuation",
+      "weight": 1
+    },
+    {
+      "id": "item-41",
+      "name": {
+        "zh": "簡易折疊帳篷",
+        "en": "Compact tent"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-42",
+      "name": {
+        "zh": "輕量化睡袋",
+        "en": "Lightweight sleeping bag"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-43",
+      "name": {
+        "zh": "攜帶型淨水藥片",
+        "en": "Portable water purification tablets"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "water",
+      "weight": 2
+    },
+    {
+      "id": "item-44",
+      "name": {
+        "zh": "寬版封箱膠帶",
+        "en": "Wide packing tape"
+      },
+      "category": {
+        "zh": "裝備",
+        "en": "Equipment"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 1
+    },
+    {
+      "id": "item-45",
+      "name": {
+        "zh": "身份證與健保卡影本",
+        "en": "Copies of ID and health insurance card"
+      },
+      "category": {
+        "zh": "證件",
+        "en": "Documents"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 3
+    },
+    {
+      "id": "item-46",
+      "name": {
+        "zh": "學生證影本",
+        "en": "Copy of student ID"
+      },
+      "category": {
+        "zh": "證件",
+        "en": "Documents"
+      },
+      "audience": "student",
+      "context": "evacuation",
+      "weight": 2
+    },
+    {
+      "id": "item-47",
+      "name": {
+        "zh": "少量現金與零錢",
+        "en": "Small cash and coins"
+      },
+      "category": {
+        "zh": "證件",
+        "en": "Documents"
+      },
+      "audience": "general",
+      "context": "power",
+      "weight": 3
+    },
+    {
+      "id": "item-48",
+      "name": {
+        "zh": "緊急聯絡資訊卡",
+        "en": "Emergency contact card"
+      },
+      "category": {
+        "zh": "證件",
+        "en": "Documents"
+      },
+      "audience": "general",
+      "context": "trapped",
+      "weight": 3
+    },
+    {
+      "id": "item-49",
+      "name": {
+        "zh": "存摺與重要契約影本",
+        "en": "Copies of bankbook and key documents"
+      },
+      "category": {
+        "zh": "證件",
+        "en": "Documents"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 1
+    },
+    {
+      "id": "item-50",
+      "name": {
+        "zh": "備用住家鑰匙",
+        "en": "Spare house key"
+      },
+      "category": {
+        "zh": "證件",
+        "en": "Documents"
+      },
+      "audience": "general",
+      "context": "evacuation",
+      "weight": 2
+    }
+  ],
+  "events": [
+    {
+      "id": "earthquake",
+      "phase": "main",
+      "mode": "situational",
+      "scene": "earthquake",
+      "title": {
+        "zh": "強震來襲",
+        "en": "Major Earthquake"
+      },
+      "description": {
+        "zh": "家具劇烈搖晃，碎片開始掉落。你現在應該怎麼做？",
+        "en": "Furniture is shaking and debris is falling. What should you do now?"
+      },
+      "tip": {
+        "zh": "趴下、掩護、穩住；搖晃停止前不要衝出建築。",
+        "en": "Drop, cover, and hold on. Do not rush outside while the shaking continues."
+      },
+      "choices": [
+        {
+          "text": {
+            "zh": "趴下，躲在堅固桌下並抓住桌腳",
+            "en": "Drop, cover under a sturdy table, and hold on"
+          },
+          "hp": 0,
+          "correct": true
+        },
+        {
+          "text": {
+            "zh": "立刻跑向樓梯或電梯",
+            "en": "Run for the stairs or elevator"
+          },
+          "hp": -3
+        },
+        {
+          "text": {
+            "zh": "站在窗邊查看外面",
+            "en": "Stand by a window to look outside"
+          },
+          "hp": -2
+        }
+      ]
+    },
+    {
+      "id": "typhoon_flood",
+      "phase": "main",
+      "mode": "situational",
+      "scene": "flood",
+      "title": {
+        "zh": "颱風豪雨與淹水",
+        "en": "Typhoon Flooding"
+      },
+      "description": {
+        "zh": "雨水快速淹進一樓，地下室停車場的車還沒移走。",
+        "en": "Floodwater is entering the ground floor. A car remains in the basement."
+      },
+      "tip": {
+        "zh": "不要進入地下室移車。切勿涉水，依指示往高處撤離。",
+        "en": "Never enter a flooded basement to move a car. Avoid walking through floodwater and move to higher ground as directed."
+      },
+      "choices": [
+        {
+          "text": {
+            "zh": "不進地下室，通知家人並往高處移動",
+            "en": "Stay out of the basement, alert family, and move higher"
+          },
+          "hp": 0,
+          "correct": true
+        },
+        {
+          "text": {
+            "zh": "趕快下地下室移車",
+            "en": "Rush downstairs to move the car"
+          },
+          "hp": -4
+        },
+        {
+          "text": {
+            "zh": "徒步穿越積水去找物資",
+            "en": "Walk through floodwater to find supplies"
+          },
+          "hp": -3
+        }
+      ]
+    },
+    {
+      "id": "house_fire",
+      "phase": "main",
+      "mode": "situational",
+      "scene": "fire",
+      "title": {
+        "zh": "住宅火警",
+        "en": "House Fire"
+      },
+      "description": {
+        "zh": "走廊有煙，警報器響起。逃生路線仍可通行。",
+        "en": "Smoke fills the hallway and the alarm sounds. An exit route is still available."
+      },
+      "tip": {
+        "zh": "保持低姿勢避開濃煙，沿安全路線離開，不搭電梯。",
+        "en": "Stay low under smoke, use a safe exit, and never use an elevator."
+      },
+      "choices": [
+        {
+          "text": {
+            "zh": "低姿勢沿安全逃生路線撤離，不搭電梯",
+            "en": "Stay low, use a safe exit, and avoid elevators"
+          },
+          "hp": 0,
+          "correct": true
+        },
+        {
+          "text": {
+            "zh": "回房間收拾更多物品",
+            "en": "Return to collect more belongings"
+          },
+          "hp": -3
+        },
+        {
+          "text": {
+            "zh": "搭電梯快速下樓",
+            "en": "Take the elevator down quickly"
+          },
+          "hp": -4
+        }
+      ]
+    },
+    {
+      "id": "water_outage",
+      "phase": "aftershock",
+      "mode": "item",
+      "scene": "water",
+      "title": {
+        "zh": "供水中斷",
+        "en": "Water Outage"
+      },
+      "description": {
+        "zh": "停水已持續一天，清潔與飲水都得精打細算。",
+        "en": "The water supply has been out for a day. Use stored water carefully and maintain hygiene."
+      },
+      "tip": {
+        "zh": "優先飲用安全儲水，避免飲用來源不明的水；照顧家庭特殊衛生需求。",
+        "en": "Prioritize safe stored water, avoid unknown sources, and plan for household hygiene needs."
+      },
+      "requiredContext": "water"
+    },
+    {
+      "id": "power_blackout",
+      "phase": "aftershock",
+      "mode": "item",
+      "scene": "blackout",
+      "title": {
+        "zh": "大範圍停電",
+        "en": "Power Blackout"
+      },
+      "description": {
+        "zh": "夜幕降臨，停電與通訊不穩讓家人感到不安。",
+        "en": "Night falls during a power outage, and unreliable communications worry the family."
+      },
+      "tip": {
+        "zh": "用安全照明並收聽官方資訊；為孩童安排安撫活動。",
+        "en": "Use safe lighting, listen to official updates, and plan comforting activities for children."
+      },
+      "requiredContext": "power"
+    },
+    {
+      "id": "trapped_rubble",
+      "phase": "aftershock",
+      "mode": "item",
+      "scene": "rubble",
+      "title": {
+        "zh": "受困瓦礫堆",
+        "en": "Trapped Under Rubble"
+      },
+      "description": {
+        "zh": "你被困在狹小空間，附近可能有救援人員。選擇物品或求救方式。",
+        "en": "You are trapped in a confined space. Rescuers may be nearby. Choose an item or way to signal."
+      },
+      "tip": {
+        "zh": "減少移動與喊叫以保留體力；用哨子或敲擊聲規律求救。",
+        "en": "Limit movement and shouting to conserve energy. Signal with a whistle or rhythmic knocking."
+      },
+      "requiredContext": "trapped",
+      "special": "whistle"
+    },
+    {
+      "id": "landslide",
+      "phase": "aftershock",
+      "mode": "situational",
+      "scene": "landslide",
+      "title": {
+        "zh": "土石流紅色警戒",
+        "en": "Landslide Red Alert"
+      },
+      "description": {
+        "zh": "手機收到所在地區土石流紅色警戒，雨勢持續。",
+        "en": "Your area receives a landslide red alert while heavy rain continues."
+      },
+      "tip": {
+        "zh": "立即依地方政府指示撤離至安全處所，不開車進入警戒區。",
+        "en": "Evacuate to a safe location as instructed by local authorities. Do not drive into the alert area."
+      },
+      "choices": [
+        {
+          "text": {
+            "zh": "立即依指示步行前往安全收容處所",
+            "en": "Evacuate to the designated safe shelter as instructed"
+          },
+          "hp": 0,
+          "correct": true
+        },
+        {
+          "text": {
+            "zh": "留在家中觀察雨勢",
+            "en": "Stay home and watch the rain"
+          },
+          "hp": -3
+        },
+        {
+          "text": {
+            "zh": "開車進入警戒區接人",
+            "en": "Drive into the alert area to pick someone up"
+          },
+          "hp": -4
+        }
+      ]
+    },
+    {
+      "id": "rescue_team",
+      "phase": "aftershock",
+      "mode": "situational",
+      "scene": "rescue",
+      "title": {
+        "zh": "聽見救援隊經過",
+        "en": "Rescue Team Passing"
+      },
+      "description": {
+        "zh": "你聽到救援隊在附近呼喊，必須讓他們辨認你的位置。",
+        "en": "You hear a rescue team nearby. Help them locate you."
+      },
+      "tip": {
+        "zh": "使用哨子或規律敲擊發出信號；避免持續大喊消耗體力。",
+        "en": "Signal with a whistle or rhythmic knocks. Avoid prolonged shouting."
+      },
+      "choices": [
+        {
+          "text": {
+            "zh": "拿硬物規律敲擊牆壁",
+            "en": "Knock rhythmically on a wall with a hard object"
+          },
+          "hp": 0,
+          "correct": true,
+          "ending": "earlyRescue"
+        },
+        {
+          "text": {
+            "zh": "持續大聲呼喊直到聲音沙啞",
+            "en": "Shout continuously until your voice gives out"
+          },
+          "hp": -2
+        },
+        {
+          "text": {
+            "zh": "保持安靜等待，不發出任何信號",
+            "en": "Stay silent and make no signal"
+          },
+          "hp": -2
+        }
+      ]
+    },
+    {
+      "id": "evacuation",
+      "phase": "final",
+      "mode": "item",
+      "scene": "evacuation",
+      "title": {
+        "zh": "緊急撤離",
+        "en": "Final Evacuation"
+      },
+      "description": {
+        "zh": "避難收容處所開放，請帶著家人與必要物品安全撤離。",
+        "en": "A public shelter has opened. Evacuate safely with your family and essential supplies."
+      },
+      "tip": {
+        "zh": "攜帶身分證明、必要藥品、緊急聯絡資訊與家人會合計畫。",
+        "en": "Bring identification, essential medicine, emergency contacts, and a family meeting plan."
+      },
+      "requiredContext": "evacuation"
+    }
+  ],
+  "tutorial": [
+    {
+      "title": {
+        "zh": "地震保命三步驟",
+        "en": "Earthquake: Drop, Cover, Hold On"
+      },
+      "body": {
+        "zh": "趴下、掩護、穩住；遠離窗戶與會掉落的物品。",
+        "en": "Drop, cover, and hold on. Stay away from windows and falling objects."
+      }
+    },
+    {
+      "title": {
+        "zh": "淹水避開地下室",
+        "en": "Flood safety"
+      },
+      "body": {
+        "zh": "絕不在淹水時進地下室移車。往高處撤離並遠離流動水域。",
+        "en": "Never enter a flooded basement to move a vehicle. Move higher and stay away from moving water."
+      }
+    },
+    {
+      "title": {
+        "zh": "火場低姿勢逃生",
+        "en": "Fire escape"
+      },
+      "body": {
+        "zh": "低姿勢沿安全路線撤離，不搭電梯；逃出後不要折返。",
+        "en": "Stay low, use a safe exit, never use elevators, and do not re-enter."
+      }
+    },
+    {
+      "title": {
+        "zh": "受困時保存體力",
+        "en": "If trapped"
+      },
+      "body": {
+        "zh": "減少移動，利用哨子或規律敲擊求救，避免持續喊叫吸入粉塵。",
+        "en": "Limit movement and signal with a whistle or rhythmic knocks instead of prolonged shouting."
+      }
+    }
+  ],
+  "handbook": [
+    {
+      "title": {
+        "zh": "飲水與衛生",
+        "en": "Water and hygiene"
+      },
+      "body": {
+        "zh": "備妥飲用水與淨水用品，並按家庭成員需求準備衛生用品。",
+        "en": "Store drinking water and purification supplies, and plan hygiene items for each household member."
+      }
+    },
+    {
+      "title": {
+        "zh": "照明與資訊",
+        "en": "Lighting and information"
+      },
+      "body": {
+        "zh": "準備手電筒、備用電池與收音機，留意官方災情資訊。",
+        "en": "Keep a flashlight, spare batteries, and a radio; monitor official updates."
+      }
+    },
+    {
+      "title": {
+        "zh": "撤離與特殊需求",
+        "en": "Evacuation and specific needs"
+      },
+      "body": {
+        "zh": "證件影本、現金、緊急聯絡卡及慢性病用藥應放在容易取得處。",
+        "en": "Keep document copies, cash, emergency contacts, and chronic-condition medicine accessible."
+      }
+    },
+    {
+      "title": {
+        "zh": "警戒與避難",
+        "en": "Alerts and evacuation"
+      },
+      "body": {
+        "zh": "收到撤離或土石流警戒時，依地方政府指示前往安全地點。",
+        "en": "When an evacuation or landslide alert is issued, follow local authorities to a safe location."
+      }
+    }
+  ]
+}

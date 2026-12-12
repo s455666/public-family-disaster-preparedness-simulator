@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="互動式家庭防災準備與五日生存模擬教育工具">
+  <title>全民防災準備生存模擬器 | Disaster Preparedness Simulator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/custom.css') }}">
+  <script defer src="{{ url_for('static', filename='js/game.js') }}"></script>
+</head>
+<body class="min-h-screen text-slate-100">
+  <div id="toast" role="status" aria-live="polite" class="toast"><span>⚠️</span><span id="toast-message"></span></div>
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/85 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6" aria-label="Main navigation">
+      <a href="#" class="brand"><span class="text-2xl">🎒</span><span data-i18n="brand">全民防災準備生存模擬器</span></a>
+      <div class="flex items-center gap-2">
+        <button id="handbook-open" class="nav-button" type="button">📖 <span data-i18n="handbook">家庭防災手冊</span></button>
+        <button id="language-toggle" class="nav-button lang-button" type="button" aria-label="Switch language">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 py-7 sm:px-6 sm:py-10">
+    <section id="screen-setup" class="space-y-6">
+      <div class="hero-panel glass-panel">
+        <p class="eyebrow" data-i18n="eyebrow">五日互動式防災教育體驗</p>
+        <h1 data-i18n="heroTitle">災害來臨前，為家人做好準備</h1>
+        <p class="hero-copy" data-i18n="heroCopy">選擇家庭組成，再從 50 項防災物資中挑出十件，進入五日生存情境。</p>
+        <div class="hero-meta"><span>♥ <span data-i18n="startingHp">初始生命值</span> 10</span><span>🎒 <span data-i18n="packExactly">背包恰好 10 件</span></span><span>🌐 中文 / English</span></div>
+      </div>
+
+      <section class="glass-panel p-5 sm:p-6" aria-labelledby="family-heading">
+        <div class="section-heading"><span class="step-number">01</span><div><h2 id="family-heading" data-i18n="familyTitle">你的家庭組成</h2><p data-i18n="familyHelp">特殊家庭需求會影響事件中的物資檢核。</p></div></div>
+        <div id="family-options" class="grid gap-3 md:grid-cols-3">
+          <label class="choice-card"><input type="radio" name="family" value="general"><span class="choice-emoji">🧑</span><span><strong data-i18n="familyGeneral">一般成人</strong><small data-i18n="familyGeneralSub">僅成人家庭成員</small></span></label>
+          <label class="choice-card"><input type="radio" name="family" value="senior"><span class="choice-emoji">🧓</span><span><strong data-i18n="familySenior">家有年邁長者</strong><small data-i18n="familySeniorSub">留意用藥與日常照護</small></span></label>
+          <label class="choice-card"><input type="radio" name="family" value="student"><span class="choice-emoji">🎒</span><span><strong data-i18n="familyStudent">家有學童／學生</strong><small data-i18n="familyStudentSub">留意安全、聯絡與安撫</small></span></label>
+        </div>
+      </section>
+
+      <section class="glass-panel p-5 sm:p-6" aria-labelledby="items-heading">
+        <div class="mb-5 flex flex-wrap items-end justify-between gap-3">
+          <div class="section-heading mb-0"><span class="step-number amber">02</span><div><h2 id="items-heading" data-i18n="itemsTitle">準備你的 10 件物資</h2><p data-i18n="itemsHelp">依照家庭需要與不同災害情境來搭配。</p></div></div>
+          <span id="item-count" class="count-badge" aria-live="polite">0 / 10</span>
+        </div>
+        <div id="items-grid" class="grid max-h-[54vh] gap-3 overflow-y-auto pr-1 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </section>
+      <button id="start-game" class="primary-button w-full"><span>🚨</span><span data-i18n="start">封上背包，開始模擬</span><span>→</span></button>
+    </section>
+
+    <section id="screen-game" class="hidden mx-auto max-w-4xl space-y-5" aria-live="polite">
+      <div class="glass-panel flex flex-wrap items-center justify-between gap-3 p-4 sm:p-5">
+        <div><p class="eyebrow" data-i18n="survivalRun">生存模擬進行中</p><h1 id="day-label" class="day-title">Day 1</h1></div>
+        <div class="text-right"><p class="mb-1 text-xs font-bold uppercase tracking-wider text-slate-400" data-i18n="health">生命值</p><div id="hp-hearts" class="hearts" aria-label="Health"></div><span id="hp-number" class="sr-only"></span></div>
+      </div>
+      <article class="glass-panel overflow-hidden">
+        <div id="event-art" class="event-art" aria-hidden="true"></div>
+        <div class="p-5 sm:p-8">
+          <div class="mb-4 flex flex-wrap items-center gap-2"><span id="event-day-pill" class="event-pill"></span><span id="event-type-pill" class="event-pill muted"></span></div>
+          <h2 id="event-title" class="mb-3 text-2xl font-black sm:text-3xl"></h2>
+          <p id="event-description" class="mb-5 text-lg leading-relaxed text-slate-200"></p>
+          <div id="event-tip" class="tip-box mb-6"></div>
+          <div id="event-choices" class="grid gap-3"></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="screen-result" class="hidden space-y-5">
+      <div class="glass-panel result-header p-6 text-center sm:p-9">
+        <div id="result-icon" class="mb-3 text-5xl" aria-hidden="true">🏆</div>
+        <p class="eyebrow" data-i18n="simulationComplete">模擬結束</p>
+        <h1 id="result-title" class="mb-2 text-3xl font-black sm:text-4xl"></h1>
+        <p id="result-subtitle" class="text-slate-300"></p>
+      </div>
+      <figure id="death-art-card" class="hidden glass-panel overflow-hidden rounded-2xl p-2 sm:p-3">
+        <img id="death-art-image" src="{{ url_for('static', filename='images/endings/death_ending.jpg') }}" alt="" class="death-art-image">
+        <div id="death-art-fallback" class="hidden death-art-fallback" aria-hidden="true"></div>
+        <figcaption class="px-3 pb-2 pt-3 text-sm text-slate-400" data-i18n="deathArtCaption">生命值歸零結局插圖</figcaption>
+      </figure>
+      <section class="glass-panel p-5 sm:p-6"><div class="section-heading"><span class="step-number">📖</span><div><h2 data-i18n="journal">五日生存紀錄</h2><p data-i18n="journalSub">回顧每天的決策與影響。</p></div></div><ol id="result-journal" class="journal-list"></ol></section>
+      <section class="glass-panel p-5 sm:p-6"><div class="section-heading"><span class="step-number amber">✦</span><div><h2 data-i18n="gapAnalysis">個人化防災缺口分析</h2><p data-i18n="gapSub">可以優先補齊或重新檢視的物資。</p></div></div><div id="gap-analysis" class="gap-list"></div></section>
+      <button id="replay-button" class="primary-button replay-button w-full"><span>↻</span><span data-i18n="replay">重新準備，再玩一次</span></button>
+    </section>
+  </main>
+
+  <div id="tutorial-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="tutorial-title">
+    <div class="modal-card glass-panel">
+      <div class="modal-top"><div><p class="eyebrow" data-i18n="quickGuide">快速入門</p><h2 id="tutorial-title" data-i18n="tutorialTitle">新手生存指南</h2></div><button class="modal-close" type="button" data-close-modal="tutorial-modal" aria-label="Close">×</button></div>
+      <div id="tutorial-content" class="modal-content"></div>
+      <button class="primary-button w-full" type="button" data-close-modal="tutorial-modal" data-i18n="understood">我了解了，開始準備</button>
+    </div>
+  </div>
+
+  <div id="handbook-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="handbook-title">
+    <div class="modal-card glass-panel handbook-card">
+      <div class="modal-top"><div><p class="eyebrow" data-i18n="referenceGuide">家庭參考指南</p><h2 id="handbook-title" data-i18n="handbookTitle">家庭防災手冊</h2></div><button class="modal-close" type="button" data-close-modal="handbook-modal" aria-label="Close">×</button></div>
+      <div id="handbook-content" class="modal-content"></div>
+      <a class="reference-link" href="https://www.disasterlearning.gov.taipei/tw/Knowledge/ugC_Knowledge_Catalog.aspx" target="_blank" rel="noopener noreferrer"><span data-i18n="externalReference">臺北市防災資訊網</span> ↗</a>
+    </div>
+  </div>
+</body>
+</html>
