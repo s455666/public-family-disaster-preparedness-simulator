@@ -1075,5 +1075,12 @@
         "en": "When an evacuation or landslide alert is issued, follow local authorities to a safe location."
       }
     }
-  ]
+  ],
+  "endingImages": {
+    "senior": "/static/images/endings/senior_ending.jpg",
+    "death": "/static/images/endings/death_ending.jpg",
+    "adult_1": "/static/images/endings/adult_ending_1.jpg",
+    "adult_2": "/static/images/endings/adult_ending_2.jpg",
+    "student": "/static/images/endings/student_ending.jpg"
+  }
 }

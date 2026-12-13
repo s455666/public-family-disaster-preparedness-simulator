@@ -74,10 +74,10 @@
         <h1 id="result-title" class="mb-2 text-3xl font-black sm:text-4xl"></h1>
         <p id="result-subtitle" class="text-slate-300"></p>
       </div>
-      <figure id="death-art-card" class="hidden glass-panel overflow-hidden rounded-2xl p-2 sm:p-3">
-        <img id="death-art-image" src="{{ url_for('static', filename='images/endings/death_ending.jpg') }}" alt="" class="death-art-image">
-        <div id="death-art-fallback" class="hidden death-art-fallback" aria-hidden="true"></div>
-        <figcaption class="px-3 pb-2 pt-3 text-sm text-slate-400" data-i18n="deathArtCaption">生命值歸零結局插圖</figcaption>
+      <figure id="ending-art-card" class="hidden glass-panel overflow-hidden rounded-2xl p-2 sm:p-3">
+        <img id="ending-art-image" src="{{ url_for('static', filename='images/endings/death_ending.jpg') }}" alt="" class="ending-art-image">
+        <div id="ending-art-fallback" class="hidden ending-art-fallback" aria-hidden="true"></div>
+        <figcaption class="px-3 pb-2 pt-3 text-sm text-slate-400" data-i18n="endingArtCaption">結局插畫</figcaption>
       </figure>
       <section class="glass-panel p-5 sm:p-6"><div class="section-heading"><span class="step-number">📖</span><div><h2 data-i18n="journal">五日生存紀錄</h2><p data-i18n="journalSub">回顧每天的決策與影響。</p></div></div><ol id="result-journal" class="journal-list"></ol></section>
       <section class="glass-panel p-5 sm:p-6"><div class="section-heading"><span class="step-number amber">✦</span><div><h2 data-i18n="gapAnalysis">個人化防災缺口分析</h2><p data-i18n="gapSub">可以優先補齊或重新檢視的物資。</p></div></div><div id="gap-analysis" class="gap-list"></div></section>

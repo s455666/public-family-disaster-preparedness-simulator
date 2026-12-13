@@ -6,13 +6,16 @@
 
 This bilingual, privacy-friendly learning tool helps households practice emergency-kit planning and safe decisions through a five-day scenario. Players select exactly ten items from a 50-item dataset and receive a personalized learning review. It is educational material; follow current instructions from local authorities and fire services during real emergencies.
 
+Five local ending illustrations cover death, two general-adult outcomes, senior households, and student households. When HP reaches zero, the result screen uses `death_ending.jpg`; a built-in SVG scene appears if an image fails to load. Ending copy, replay, the survival journal, and the gap analysis switch languages live.
+
 ## 遊戲機制 | Game mechanics
 
 - 選擇一般成人、長者或學童家庭，從 50 項資料選 10 項物資。
 - 五天生存循環：第一天主災害、第二至四天隨機災後事件（不重複）、第五天緊急撤離。初始生命值 10。
 - 依家庭組成檢查長者與學童的特殊需求；結局提供逐日紀錄與物資缺口分析。
 - 地震、颱風淹水、火災、停水、停電、受困、土石流警戒、救援隊經過與撤離均以本地 SVG 場景繪製，無外部圖片依賴。
-- `static/images/endings/death_ending.jpg` 為生命值歸零結局插圖；若圖檔無法載入，結果頁會切換至內建向量替代圖。
+- `static/images/endings/` 提供五種結局插畫：死亡、一般成人（兩款）、長者家庭與學童家庭。生命值歸零時會顯示 `death_ending.jpg`；圖片載入失敗時會切換至內建 SVG 場景。
+- 結局插畫會依家庭組成與生存狀態選擇；結局標題、說明、重玩按鈕、逐日紀錄與缺口分析均支援即時中英文切換。
 
 ## 本機啟動 | Run locally
 
